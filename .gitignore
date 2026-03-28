@@ -1,0 +1,6 @@
+.env
+env.example
+__pycache__/
+*.pyc
+leads_output_*.json
+bark_agent_fixed.py
